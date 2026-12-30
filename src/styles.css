@@ -51,15 +51,15 @@
      #c2410c is the same hue one step darker: 5.18:1 with white and 4.85:1 on the
      cream background, passing both. The brand still reads as burnt orange; it
      just stops failing axe. Verified by e2e/accessibility.spec.ts. */
-  --primary: #c2410c;
-  --primary-solid: #c2410c;
+  --primary: #9B596B;
+  --primary-solid: #9B596B;
   --on-primary: #ffffff;
-  --primary-glow: rgba(194, 65, 12, 0.18);
-  --primary-glow-sm: rgba(194, 65, 12, 0.08);
+  --primary-glow: rgba(155, 89, 107, 0.18);
+  --primary-glow-sm: rgba(155, 89, 107, 0.08);
 
-  --brand-orange: #ea580c;
-  --secondary: #e11d48;
-  --secondary-dim: #be123c;
+  --brand-orange: #C58F9D;
+  --secondary: #C58F9D;
+  --secondary-dim: #9B596B;
   --on-secondary: #ffffff;
   --tertiary: #b45309;
   --on-tertiary: #ffffff;
@@ -79,11 +79,11 @@
   --nav-bg: #ffffff;
   --scroll-track: #f3efeb;
   --scroll-thumb: #ddd3c7;
-  --scroll-thumb-hi: #d9480f;
-  --toggle-bg: rgba(217, 72, 15, 0.06);
-  --toggle-border: rgba(217, 72, 15, 0.22);
+  --scroll-thumb-hi: #C58F9D;
+  --toggle-bg: rgba(197, 143, 157, 0.10);
+  --toggle-border: rgba(197, 143, 157, 0.30);
   --table-header-bg: #f0ebe6;
-  --table-header-fg: #9a3412;
+  --table-header-fg: #9B596B;
   --table-row-bg: #ffffff;
   --table-row-hover: #faf7f4;
   --table-border: #e7e0d8;
@@ -103,16 +103,16 @@
   --outline: #332a21;
   --outline-hi: #4a3e31;
 
-  --primary: #fb923c;
-  --primary-solid: #fb923c;
+  --primary: #D8ADB5;
+  --primary-solid: #D8ADB5;
   --on-primary: #271204;
-  --primary-glow: rgba(251, 146, 60, 0.2);
-  --primary-glow-sm: rgba(251, 146, 60, 0.1);
+  --primary-glow: rgba(216, 173, 181, 0.2);
+  --primary-glow-sm: rgba(216, 173, 181, 0.1);
 
-  --brand-orange: #fb923c;
-  --secondary: #fb7185;
-  --secondary-dim: #f43f5e;
-  --on-secondary: #2a050e;
+  --brand-orange: #D8ADB5;
+  --secondary: #C58F9D;
+  --secondary-dim: #9B596B;
+  --on-secondary: #271820;
   --tertiary: #fbbf24;
   --on-tertiary: #422006;
   --quaternary: #2dd4bf;
@@ -128,11 +128,11 @@
   --nav-bg: #100c08;
   --scroll-track: #1d1712;
   --scroll-thumb: #352b21;
-  --scroll-thumb-hi: #fb923c;
-  --toggle-bg: rgba(251, 146, 60, 0.08);
-  --toggle-border: rgba(251, 146, 60, 0.25);
+  --scroll-thumb-hi: #D8ADB5;
+  --toggle-bg: rgba(216, 173, 181, 0.08);
+  --toggle-border: rgba(216, 173, 181, 0.25);
   --table-header-bg: #241d16;
-  --table-header-fg: #fb923c;
+  --table-header-fg: #D8ADB5;
   --table-row-bg: #16110c;
   --table-row-hover: #1d1712;
   --table-border: #332a21;
